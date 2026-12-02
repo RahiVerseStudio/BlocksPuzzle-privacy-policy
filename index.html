@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Blocks Puzzle · Privacy Policy · RahiVerse Studio</title>
+<meta name="description" content="Privacy policy for Blocks Puzzle, the stone, neon and crystal falling-block puzzle game for Android by RahiVerse Studio: what the game does, what data it uses and your choices.">
+<meta name="theme-color" content="#120d0a">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bowlby+One+SC&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+/* Blocks Puzzle privacy policy, dressed as the game's Stone Temple: dark rock, carved slabs, gold lettering, lava cracks. */
+:root{
+  --rock:#0d0a08; --slab:#2a1e16; --slab-deep:#1b130e; --edge:#55391f; --edge-hi:rgba(255,214,160,.14);
+  --gold-hi:#ffe08a; --gold:#f2b450; --gold-deep:#c9781e; --lava:#ff7a1a; --ember:#ffb347;
+  --ink:#f1e6d6; --soft:#cbb59b; --muted:#9c8670; --link:#ffc46a;
+  --neon:#22e6ff; --crystal:#b48cff;
+  --grain:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='240' height='240'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 .6  0 0 0 0 .45  0 0 0 0 .32  0 0 0 .55 0'/></filter><rect width='240' height='240' filter='url(%23n)' opacity='.5'/></svg>");
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:16px}
+body{
+  margin:0; color:var(--ink); font:17px/1.65 "Source Sans 3",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  background:
+    radial-gradient(60% 40% at 50% 0%, rgba(255,122,26,.16), transparent 70%),
+    radial-gradient(40% 30% at 0% 100%, rgba(255,90,10,.14), transparent 70%),
+    radial-gradient(40% 30% at 100% 70%, rgba(255,90,10,.10), transparent 70%),
+    linear-gradient(rgba(8,6,4,.5),rgba(8,6,4,.5)), var(--grain), linear-gradient(#15100d, var(--rock));
+  background-attachment:fixed; overflow-x:hidden;
+}
+/* glowing cracks in the rock behind the page */
+.cracks{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:0;opacity:.55}
+.wrap{position:relative;z-index:1;max-width:860px;margin:0 auto;padding:0 18px 64px}
+
+/* ---------- header ---------- */
+header{text-align:center;padding:48px 0 20px}
+.logo{width:132px;height:132px;border-radius:30px;display:block;margin:0 auto 18px;
+  box-shadow:0 0 0 2px #6a4526,0 0 0 6px rgba(0,0,0,.5),0 0 46px rgba(255,122,26,.45),0 14px 30px rgba(0,0,0,.6)}
+.studio{font:700 13px/1 "Source Sans 3",sans-serif;letter-spacing:.32em;text-transform:uppercase;color:var(--ember);margin:0 0 10px}
+.carved, h1, h2{font-family:"Bowlby One SC","Arial Black",Impact,sans-serif;font-weight:400;
+  background:linear-gradient(180deg,var(--gold-hi) 0%,var(--gold) 55%,var(--gold-deep) 100%);
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+  filter:drop-shadow(0 -1px 0 rgba(20,8,2,.9)) drop-shadow(0 2px 0 rgba(255,170,70,.25)) drop-shadow(0 0 14px rgba(255,122,26,.35))}
+h1{font-size:clamp(40px,9vw,68px);line-height:1;margin:0;letter-spacing:.02em}
+.subtitle{font:400 clamp(18px,3.6vw,24px)/1.2 "Bowlby One SC","Arial Black",sans-serif;color:var(--ink);opacity:.92;margin:10px 0 6px;letter-spacing:.06em}
+.meta{color:var(--soft);font-size:15px;margin:0}
+
+/* ---------- quick links ---------- */
+nav{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin:22px 0 30px}
+nav a{font:700 13px/1 "Source Sans 3",sans-serif;letter-spacing:.08em;text-transform:uppercase;text-decoration:none;color:#2a1204;
+  padding:10px 14px;border-radius:999px;background:linear-gradient(#ffd77a,#e9a13d);
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.55),inset 0 -2px 0 rgba(120,50,0,.45),0 3px 10px rgba(0,0,0,.45)}
+nav a:hover,nav a:focus-visible{background:linear-gradient(#ffe7a3,#f2b450);outline:none;box-shadow:0 0 0 2px #fff3cf,0 0 18px rgba(255,170,60,.6)}
+
+/* ---------- stone slabs ---------- */
+.slab{position:relative;margin:0 0 22px;padding:26px 26px 20px;border-radius:18px;border:1px solid var(--edge);
+  background:linear-gradient(180deg,rgba(255,214,160,.07),rgba(0,0,0,.2)),var(--grain),linear-gradient(var(--slab),var(--slab-deep));
+  box-shadow:inset 0 1px 0 var(--edge-hi),inset 0 -3px 0 rgba(0,0,0,.45),0 12px 34px rgba(0,0,0,.5)}
+.slab::before{content:"";position:absolute;inset:6px;border-radius:13px;border:1px solid rgba(255,200,120,.08);pointer-events:none}
+h2{font-size:clamp(22px,4.4vw,30px);line-height:1.15;margin:0 0 14px;letter-spacing:.02em}
+h3{font:700 19px/1.3 "Source Sans 3",sans-serif;color:var(--gold-hi);margin:20px 0 6px;letter-spacing:.01em}
+p{margin:0 0 12px}
+ul{list-style:none;padding:0;margin:0 0 12px}
+li{position:relative;padding-left:24px;margin:0 0 8px}
+li::before{content:"";position:absolute;left:4px;top:.62em;width:9px;height:9px;transform:rotate(45deg);
+  background:linear-gradient(135deg,var(--gold-hi),var(--lava));box-shadow:0 0 8px rgba(255,122,26,.7)}
+strong{color:#fff3df}
+a{color:var(--link);text-underline-offset:3px;overflow-wrap:anywhere}
+a:hover{color:#ffe0a8}
+.small{color:var(--soft);font-size:15px}
+
+/* the summary slab glows like a fresh line clear */
+.summary{border-color:#8a5a2c;box-shadow:inset 0 1px 0 var(--edge-hi),0 0 0 1px rgba(255,122,26,.25),0 0 40px rgba(255,122,26,.22),0 12px 34px rgba(0,0,0,.5)}
+.summary p{font-size:18px}
+
+/* three worlds */
+.worlds{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:6px 0 10px}
+.world{padding:16px 16px 12px;border-radius:14px;background:rgba(0,0,0,.28);border:1px solid rgba(255,255,255,.06);border-top:3px solid var(--c)}
+.world b{display:block;font:400 17px/1.2 "Bowlby One SC","Arial Black",sans-serif;color:var(--c);margin-bottom:6px;letter-spacing:.03em;text-shadow:0 0 12px var(--c)}
+.world p{font-size:15px;color:var(--soft);margin:0}
+.world.stone{--c:#ffb347}.world.neon{--c:var(--neon)}.world.crystal{--c:var(--crystal)}
+
+/* rules as two columns of small tablets */
+.tablets{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+.tablet{padding:14px 16px 6px;border-radius:12px;background:rgba(0,0,0,.25);border:1px solid rgba(255,200,120,.1)}
+.tablet h3{margin-top:0}
+
+table{width:100%;border-collapse:collapse;margin:4px 0 14px;font-size:15.5px}
+th,td{text-align:left;padding:9px 10px;border-bottom:1px solid rgba(255,200,120,.12);vertical-align:top}
+th{font-weight:700;color:var(--gold-hi);white-space:nowrap}
+.tag{display:inline-block;font:700 12px/1 "Source Sans 3",sans-serif;letter-spacing:.06em;text-transform:uppercase;padding:5px 8px;border-radius:6px;margin-left:6px;vertical-align:2px}
+.tag.on{background:rgba(255,122,26,.18);color:var(--ember);border:1px solid rgba(255,122,26,.45)}
+.tag.off{background:rgba(120,200,120,.12);color:#a8e6a0;border:1px solid rgba(120,200,120,.35)}
+
+footer{text-align:center;color:var(--muted);font-size:14px;margin-top:34px}
+footer .carved{font-size:20px;display:inline-block;margin-bottom:6px}
+
+@media (max-width:680px){
+  .worlds,.tablets{grid-template-columns:1fr}
+  .slab{padding:22px 18px 16px}
+  body{font-size:16.5px}
+  th{white-space:normal}
+}
+@media (prefers-reduced-motion:no-preference){
+  .cracks path{animation:pulse 5s ease-in-out infinite}
+  .cracks path:nth-child(2n){animation-delay:-2.5s}
+  @keyframes pulse{0%,100%{opacity:.55}50%{opacity:1}}
+}
+@media print{body{background:#fff;color:#000}.cracks,nav{display:none}.slab{box-shadow:none;background:#fff;border-color:#999}h1,h2,.carved{color:#7a4a12;background:none;filter:none}}
+</style>
+</head>
+<body>
+<svg class="cracks" viewBox="0 0 1000 1000" preserveAspectRatio="none" aria-hidden="true">
+  <defs><filter id="glow"><feGaussianBlur stdDeviation="3"/><feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+  <g fill="none" stroke="#ff7a1a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" filter="url(#glow)">
+    <path d="M0 120 L40 135 L62 128 L95 150 L120 146"/>
+    <path d="M1000 260 L968 272 L950 266 L920 290 L905 286"/>
+    <path d="M0 640 L30 628 L55 650 L88 642"/>
+    <path d="M1000 820 L960 812 L938 834 L900 828 L880 846"/>
+    <path d="M420 1000 L432 972 L418 950 L440 930"/>
+  </g>
+</svg>
+
+<div class="wrap">
+<header>
+  <img class="logo" alt="Blocks Puzzle logo: three rows of stone blocks, the bottom row breaking apart in glowing lava" width="132" height="132"
+       src="data:image/webp;base64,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">
+  <p class="studio">RahiVerse Studio</p>
+  <h1>Blocks Puzzle</h1>
+  <p class="subtitle">Privacy Policy</p>
+  <p class="meta">Effective 2 December 2026 · Android app <code>com.rahiverse.blockspuzzle</code></p>
+</header>
+
+<nav aria-label="Sections">
+  <a href="#in-short">In short</a>
+  <a href="#the-game">The game</a>
+  <a href="#how-to-play">How to play</a>
+  <a href="#music">Music &amp; sound</a>
+  <a href="#sign-in">Google sign-in</a>
+  <a href="#data">Your data</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<main>
+<section class="slab summary" id="in-short">
+  <h2>In short</h2>
+  <p>Blocks Puzzle has <strong>no ads</strong> and <strong>no in-app purchases</strong>, and you can play <strong>without an account</strong>.</p>
+  <ul>
+    <li><strong>Google sign-in is optional.</strong> If you sign in, the game keeps your name and profile picture on your phone to greet you. They are never sent to us.</li>
+    <li><strong>Anonymous gameplay statistics</strong> (such as modes played and scores) are sent through Google Firebase Analytics to help us improve the game. You can switch this off at any time in Settings.</li>
+    <li>Your settings, scores and stars are saved <strong>only on your device</strong>.</li>
+    <li>The game asks for <strong>no special permissions</strong>: no camera, microphone, contacts, files or location.</li>
+  </ul>
+</section>
+
+<section class="slab" id="the-game">
+  <h2>About the game</h2>
+  <p>Blocks Puzzle is a falling-block puzzle game for Android, made by RahiVerse Studio for players aged 14 and over. Slide, rotate and drop the falling pieces to fill whole rows on a tall 12 × 25 board. Every full row breaks away and scores points.</p>
+  <h3>Three worlds</h3>
+  <div class="worlds">
+    <div class="world stone"><b>Stone Temple</b><p>Carved stone blocks that crack and crumble with every line, behind a great temple gate.</p></div>
+    <div class="world neon"><b>Neon Reactor</b><p>Glowing tiles in cyan, magenta and electric blue, inside a sci-fi vault.</p></div>
+    <div class="world crystal"><b>Crystal Cavern</b><p>Faceted crystals in violet, cyan, magenta, emerald and sapphire.</p></div>
+  </div>
+  <p class="small">Each world has its own gate, blocks, lettering, music and sound effects. Change the world at any time in Settings → Display → Theme, or with the Skin button during a game.</p>
+  <h3>Four ways to play</h3>
+  <ul>
+    <li><strong>Classic:</strong> 20 levels that get faster, then endless play. New piece shapes join at levels 5 and 10.</li>
+    <li><strong>Sprint:</strong> 15 stages against the clock.</li>
+    <li><strong>Challenge:</strong> 30 levels, each with its own goal and a limited number of pieces.</li>
+    <li><strong>Zen:</strong> no levels and no game over. Just play.</li>
+  </ul>
+  <p>Choose <strong>Easy</strong>, <strong>Normal</strong> or <strong>Hard</strong>. In Sprint and Challenge you can earn up to three stars on every stage.</p>
+</section>
+
+<section class="slab" id="how-to-play">
+  <h2>How to play</h2>
+  <div class="tablets">
+    <div class="tablet">
+      <h3>Goal</h3>
+      <ul>
+        <li>Pieces fall from the top of the board one by one.</li>
+        <li>Fill a whole row from side to side and it clears.</li>
+        <li>Clearing rows scores points and takes you up levels.</li>
+        <li>When the stack reaches the top and a new piece has no room, the game is over.</li>
+      </ul>
+    </div>
+    <div class="tablet">
+      <h3>Controls</h3>
+      <ul>
+        <li>Slide left or right to move the piece; tap beside the board to move it one step.</li>
+        <li>Tap the board, or press Rotate, to turn it.</li>
+        <li>Down moves it one row; swipe down to drop it at once.</li>
+        <li>Hold keeps a piece for later; Release brings it back (once per piece).</li>
+      </ul>
+    </div>
+    <div class="tablet">
+      <h3>Points</h3>
+      <ul>
+        <li>1, 2, 3 or 4 rows at once: 100, 300, 500 or 800 points, times the level.</li>
+        <li>Combos, back-to-back 4-row clears and All Clear bonuses score extra.</li>
+        <li>Down gives 1 point a row; a swipe-down drop gives 2.</li>
+      </ul>
+    </div>
+    <div class="tablet">
+      <h3>Difficulty</h3>
+      <ul>
+        <li><strong>Easy:</strong> pieces fall slower and wait longer before they lock.</li>
+        <li><strong>Normal:</strong> standard speed.</li>
+        <li><strong>Hard:</strong> pieces fall faster and lock sooner.</li>
+      </ul>
+    </div>
+  </div>
+  <p class="small">The full rules are in the game under Settings → General → How to play.</p>
+</section>
+
+<section class="slab" id="music">
+  <h2>Music, sound and comfort</h2>
+  <ul>
+    <li>Each world has its own music for the loading screen, the home screen and the game, plus its own sound effects for taps, rotating, dropping, line clears, combos, level ups and new high scores.</li>
+    <li>Settings → Sound has separate <strong>music</strong> and <strong>sound effect</strong> volumes and a <strong>Mute all</strong> switch. Vibration can be turned off in Settings → Controls.</li>
+    <li>Settings → Display has <strong>Reduced motion</strong>, <strong>Reduce flashes</strong>, fewer or no particles, block outlines and the ghost piece, for easier, calmer viewing.</li>
+    <li>The game only plays sound. It never uses the microphone and never records audio.</li>
+  </ul>
+</section>
+
+<section class="slab" id="sign-in">
+  <h2>Google sign-in (optional)</h2>
+  <p>Signing in is never needed to play. If you tap <strong>Sign in</strong> on the home screen or in Settings → General → Account:</p>
+  <ul>
+    <li>Google shows its own account screen. You choose an account, and Google, with your permission, gives the game your <strong>name</strong> and a link to your <strong>Google profile picture</strong>.</li>
+    <li>The game keeps <strong>only your name and picture</strong>, saved on your phone, to show "Hi, Name" with your picture on the home screen.</li>
+    <li>As part of signing in, Google also hands the game your email address and a sign-in token. The game <strong>does not keep or use</strong> them.</li>
+    <li>Your name and picture are <strong>not sent to us</strong>, are not part of the gameplay statistics, and are not shared with anyone. The picture is downloaded directly from Google's servers.</li>
+    <li>Tap <strong>Sign out</strong> in Settings → General → Account and the game deletes your name and picture from the phone. You can also remove the game's access in your Google Account, under third-party apps and services.</li>
+  </ul>
+  <p class="small">Sign-in is provided by Google through your Google account and Google Play services; Google's handling of your account is covered by the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
+</section>
+
+<section class="slab" id="data">
+  <h2>Information we collect</h2>
+  <h3>Gameplay statistics <span class="tag on">On by default</span></h3>
+  <p>While <strong>Share gameplay stats</strong> is on in Settings → General, the game records anonymous events such as:</p>
+  <ul>
+    <li>games started and finished, with the mode, difficulty, stage or level, score, lines cleared, pieces placed, combos, stars and how long the game lasted;</li>
+    <li>the world (theme) you choose and which screens of the game you open.</li>
+  </ul>
+  <p>Along with those events, Firebase Analytics automatically records a random app-instance ID for your installation, basic device and app details (device model, Android version, app version, device language), session information, and an approximate location (country or region) worked out from your IP address.</p>
+
+  <h3>What we do not collect</h3>
+  <p>We do not collect your email address, phone number, contacts, photos, files, precise location or the advertising ID (it is switched off in the app). Your name and profile picture stay on your phone and are only there if you choose to sign in.</p>
+
+  <h3>How we use it</h3>
+  <p>Only to understand how the game is played: which modes are popular, where players get stuck, and whether the difficulty needs adjusting. We do not sell any information, and we do not use it for advertising or to identify you.</p>
+
+  <h3>Who processes it</h3>
+  <p>Gameplay statistics are processed by Google through Firebase Analytics, which works for us as a service provider. See <a href="https://firebase.google.com/support/privacy">Privacy and Security in Firebase</a> and the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>. We do not share the data with anyone else.</p>
+
+  <h3>Saved on your device</h3>
+  <p>Your settings, best scores, unlocked stages and stars, and your name and profile picture if you sign in, are kept only on your phone. If you use Android backup to your Google account, Android may include them in that backup. Clearing the app's data or uninstalling the game removes them.</p>
+
+  <h3>Permissions</h3>
+  <table>
+    <tr><th>Internet</th><td>To send gameplay statistics, to sign in with Google and to download your profile picture.</td></tr>
+    <tr><th>Not used</th><td>Camera, microphone, contacts, photos and files, location, phone, SMS, and the advertising ID.</td></tr>
+  </table>
+
+  <h3>Your choices</h3>
+  <ul>
+    <li>Turn off <strong>Share gameplay stats</strong> in Settings → General. From then on no statistics are sent.</li>
+    <li>Sign in only if you want to, and sign out whenever you like.</li>
+    <li>Detailed analytics data is deleted automatically after the Google Analytics retention period, at most 14 months.</li>
+    <li>The statistics are not linked to your name or any account, so we usually cannot pick out one player's data. For any question or request about your data, email us and we will help as far as we can.</li>
+    <li>Uninstalling the game stops all collection and removes everything stored on the phone.</li>
+  </ul>
+
+  <h3>Security</h3>
+  <p>Statistics sent by Firebase Analytics and Google sign-in are encrypted in transit. Information kept on your phone stays in the game's private app storage.</p>
+
+  <h3>Children</h3>
+  <p>Blocks Puzzle is made for teens and adults aged 14 and over. It is not directed at children under 13, and we do not knowingly collect personal information from them. If you believe a child has provided information through the game, contact us and we will help remove it.</p>
+
+  <h3>Ads and purchases</h3>
+  <p>This version has no ads and no in-app purchases. If a future version adds them, or anything else that changes what is collected, we will update this policy before that version is released.</p>
+
+  <h3>Changes to this policy</h3>
+  <p>When this policy changes, the new version is posted on this page with a new effective date at the top.</p>
+</section>
+
+<section class="slab" id="contact">
+  <h2>Contact</h2>
+  <p><strong>RahiVerse Studio</strong><br>
+  Email: <a href="mailto:rahiversestudio@gmail.com">rahiversestudio@gmail.com</a></p>
+  <p class="small">We reply to privacy questions and data requests as soon as we can.</p>
+</section>
+</main>
+
+<footer>
+  <span class="carved">Blocks Puzzle</span><br>
+  © 2026 RahiVerse Studio · Made for Android
+</footer>
+</div>
+<script>/* tab icon: the logo above */document.head.insertAdjacentHTML("beforeend",'<link rel="icon" type="image/webp" href="'+document.querySelector(".logo").src+'">');</script>
+</body>
+</html>
