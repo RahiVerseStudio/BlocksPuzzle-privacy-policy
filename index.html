@@ -129,7 +129,7 @@ footer .carved{font-size:20px;display:inline-block;margin-bottom:6px}
   <p class="studio">RahiVerse Studio</p>
   <h1>Blocks Puzzle</h1>
   <p class="subtitle">Privacy Policy</p>
-  <p class="meta">Effective 2 December 2026 · Android app <code>com.rahiverse.blockspuzzle</code></p>
+  <p class="meta">Effective 4 December 2026 · Android app <code>com.rahiverse.blockspuzzle</code></p>
 </header>
 
 <nav aria-label="Sections">
@@ -138,6 +138,7 @@ footer .carved{font-size:20px;display:inline-block;margin-bottom:6px}
   <a href="#how-to-play">How to play</a>
   <a href="#music">Music &amp; sound</a>
   <a href="#sign-in">Google sign-in</a>
+  <a href="#multiplayer">Multiplayer</a>
   <a href="#data">Your data</a>
   <a href="#contact">Contact</a>
 </nav>
@@ -147,9 +148,10 @@ footer .carved{font-size:20px;display:inline-block;margin-bottom:6px}
   <h2>In short</h2>
   <p>Blocks Puzzle has <strong>no ads</strong> and <strong>no in-app purchases</strong>, and you can play <strong>without an account</strong>.</p>
   <ul>
-    <li><strong>Google sign-in is optional.</strong> If you sign in, the game keeps your name and profile picture on your phone to greet you. They are never sent to us.</li>
+    <li><strong>Google sign-in is optional.</strong> If you sign in, the game keeps your name and profile picture on your phone to greet you. They are never sent to us. If you also play multiplayer, your name is shown to the other players in your room.</li>
+    <li><strong>Multiplayer is optional.</strong> In a room, the other players see your player name and your score and, in a two-player match, your board. This goes through Google Firebase and is deleted when the room closes.</li>
     <li><strong>Anonymous gameplay statistics</strong> (such as modes played and scores) are sent through Google Firebase Analytics to help us improve the game. You can switch this off at any time in Settings.</li>
-    <li>Your settings, scores and stars are saved <strong>only on your device</strong>.</li>
+    <li>Your settings, scores, stars and unfinished games are saved <strong>only on your device</strong>.</li>
     <li>The game asks for <strong>no special permissions</strong>: no camera, microphone, contacts, files or location.</li>
   </ul>
 </section>
@@ -164,13 +166,15 @@ footer .carved{font-size:20px;display:inline-block;margin-bottom:6px}
     <div class="world crystal"><b>Crystal Cavern</b><p>Faceted crystals in violet, cyan, magenta, emerald and sapphire.</p></div>
   </div>
   <p class="small">Each world has its own gate, blocks, lettering, music and sound effects. Change the world at any time in Settings → Display → Theme, or with the Skin button during a game.</p>
-  <h3>Four ways to play</h3>
+  <h3>Ways to play</h3>
   <ul>
     <li><strong>Classic:</strong> 20 levels that get faster, then endless play. New piece shapes join at levels 5 and 10.</li>
     <li><strong>Sprint:</strong> 15 stages against the clock.</li>
     <li><strong>Challenge:</strong> 30 levels, each with its own goal and a limited number of pieces.</li>
     <li><strong>Zen:</strong> no levels and no game over. Just play.</li>
+    <li><strong>Multiplayer:</strong> Classic matches for 2 to 4 players in a private room, with the same pieces for everyone. Play until everyone is out, or for 5, 10, 15 or 20 minutes; the highest score wins.</li>
   </ul>
+  <p class="small">An unfinished Classic or Zen game is saved on your phone, so you can resume it later from where you left off.</p>
   <p>Choose <strong>Easy</strong>, <strong>Normal</strong> or <strong>Hard</strong>. In Sprint and Challenge you can earn up to three stars on every stage.</p>
 </section>
 
@@ -232,10 +236,29 @@ footer .carved{font-size:20px;display:inline-block;margin-bottom:6px}
     <li>Google shows its own account screen. You choose an account, and Google, with your permission, gives the game your <strong>name</strong> and a link to your <strong>Google profile picture</strong>.</li>
     <li>The game keeps <strong>only your name and picture</strong>, saved on your phone, to show "Hi, Name" with your picture on the home screen.</li>
     <li>As part of signing in, Google also hands the game your email address and a sign-in token. The game <strong>does not keep or use</strong> them.</li>
-    <li>Your name and picture are <strong>not sent to us</strong>, are not part of the gameplay statistics, and are not shared with anyone. The picture is downloaded directly from Google's servers.</li>
+    <li>Your name and picture are <strong>not sent to us</strong>, are not part of the gameplay statistics, and are not shared with anyone. The picture is downloaded directly from Google's servers. The one exception: if you play multiplayer while signed in, your name is shown to the other players in your room (see Multiplayer below).</li>
     <li>Tap <strong>Sign out</strong> in Settings → General → Account and the game deletes your name and picture from the phone. You can also remove the game's access in your Google Account, under third-party apps and services.</li>
   </ul>
   <p class="small">Sign-in is provided by Google through your Google account and Google Play services; Google's handling of your account is covered by the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
+</section>
+
+<section class="slab" id="multiplayer">
+  <h2>Multiplayer (optional)</h2>
+  <p>You never have to play multiplayer. When you open <strong>Multiplayer</strong> on the home screen:</p>
+  <ul>
+    <li>The game signs in to Google Firebase <strong>anonymously</strong>. Firebase gives your installation a random user ID and keeps it with the times it was created and last used. The ID is not linked to your Google account, email or name; it only lets the database check that requests come from the game.</li>
+    <li>When you create or join a room, these are stored in Google Firebase Realtime Database and shown to the other players in that room: your <strong>player name</strong> (the name you type, or your Google name if you are signed in), whether you are ready, and when you joined.</li>
+    <li>During a match the game also shares your <strong>score, level and lines cleared</strong>, whether you are out or have left, and, in a two-player match, the <strong>layout of the blocks on your board</strong> so your opponent can watch it.</li>
+    <li>Room codes are random. Anyone who has a room's code can join it until a match starts, so share a code only with people you want to play with.</li>
+  </ul>
+  <h3>How long it is kept</h3>
+  <ul>
+    <li>You are taken out of a room when you leave it or lose the connection. When the last player leaves, the room is deleted.</li>
+    <li>The names and scores of the last match stay in the room until the next match starts or the room is deleted.</li>
+    <li>Rooms left empty are deleted automatically once they are 6 hours old (the next time any player creates a room).</li>
+    <li>Rooms are stored on Google's servers in Singapore.</li>
+  </ul>
+  <p class="small">Rather not show your Google name? Sign out before you open Multiplayer and type a nickname instead. Younger players should use a nickname rather than their real name.</p>
 </section>
 
 <section class="slab" id="data">
@@ -249,20 +272,20 @@ footer .carved{font-size:20px;display:inline-block;margin-bottom:6px}
   <p>Along with those events, Firebase Analytics automatically records a random app-instance ID for your installation, basic device and app details (device model, Android version, app version, device language), session information, and an approximate location (country or region) worked out from your IP address.</p>
 
   <h3>What we do not collect</h3>
-  <p>We do not collect your email address, phone number, contacts, photos, files, precise location or the advertising ID (it is switched off in the app). Your name and profile picture stay on your phone and are only there if you choose to sign in.</p>
+  <p>We do not collect your email address, phone number, contacts, photos, files, precise location or the advertising ID (it is switched off in the app). Your profile picture stays on your phone and is only there if you choose to sign in. Your name stays on your phone too, unless you play multiplayer (see above).</p>
 
   <h3>How we use it</h3>
-  <p>Only to understand how the game is played: which modes are popular, where players get stuck, and whether the difficulty needs adjusting. We do not sell any information, and we do not use it for advertising or to identify you.</p>
+  <p>Gameplay statistics are used only to understand how the game is played: which modes are popular, where players get stuck, and whether the difficulty needs adjusting. Multiplayer information is used only to run rooms and matches. We do not sell any information, and we do not use it for advertising or to identify you.</p>
 
   <h3>Who processes it</h3>
-  <p>Gameplay statistics are processed by Google through Firebase Analytics, which works for us as a service provider. See <a href="https://firebase.google.com/support/privacy">Privacy and Security in Firebase</a> and the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>. We do not share the data with anyone else.</p>
+  <p>Gameplay statistics are processed by Google through Firebase Analytics, and multiplayer rooms through Firebase Authentication and Firebase Realtime Database; Google works for us as a service provider. See <a href="https://firebase.google.com/support/privacy">Privacy and Security in Firebase</a> and the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>. We do not share the data with anyone else.</p>
 
   <h3>Saved on your device</h3>
-  <p>Your settings, best scores, unlocked stages and stars, and your name and profile picture if you sign in, are kept only on your phone. If you use Android backup to your Google account, Android may include them in that backup. Clearing the app's data or uninstalling the game removes them.</p>
+  <p>Your settings, best scores, unlocked stages and stars, unfinished Classic and Zen games, your multiplayer nickname, and your name and profile picture if you sign in, are kept only on your phone. If you use Android backup to your Google account, Android may include them in that backup. Clearing the app's data or uninstalling the game removes them.</p>
 
   <h3>Permissions</h3>
   <table>
-    <tr><th>Internet</th><td>To send gameplay statistics, to sign in with Google and to download your profile picture.</td></tr>
+    <tr><th>Internet</th><td>To send gameplay statistics, to sign in with Google, to download your profile picture and to play multiplayer.</td></tr>
     <tr><th>Not used</th><td>Camera, microphone, contacts, photos and files, location, phone, SMS, and the advertising ID.</td></tr>
   </table>
 
@@ -270,13 +293,14 @@ footer .carved{font-size:20px;display:inline-block;margin-bottom:6px}
   <ul>
     <li>Turn off <strong>Share gameplay stats</strong> in Settings → General. From then on no statistics are sent.</li>
     <li>Sign in only if you want to, and sign out whenever you like.</li>
+    <li>Play multiplayer only if you want to. Leave a room at any time and you are taken out of it straight away.</li>
     <li>Detailed analytics data is deleted automatically after the Google Analytics retention period, at most 14 months.</li>
     <li>The statistics are not linked to your name or any account, so we usually cannot pick out one player's data. For any question or request about your data, email us and we will help as far as we can.</li>
     <li>Uninstalling the game stops all collection and removes everything stored on the phone.</li>
   </ul>
 
   <h3>Security</h3>
-  <p>Statistics sent by Firebase Analytics and Google sign-in are encrypted in transit. Information kept on your phone stays in the game's private app storage.</p>
+  <p>Statistics sent by Firebase Analytics, Google sign-in and multiplayer data are encrypted in transit. The multiplayer database only lets the game's signed-in players read rooms, and only lets a player change a room they are in or joining. Information kept on your phone stays in the game's private app storage.</p>
 
   <h3>Children</h3>
   <p>Blocks Puzzle is made for teens and adults aged 14 and over. It is not directed at children under 13, and we do not knowingly collect personal information from them. If you believe a child has provided information through the game, contact us and we will help remove it.</p>
